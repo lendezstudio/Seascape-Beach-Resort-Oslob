@@ -10,8 +10,8 @@
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/italiana.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="app.js?v=5" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -28,6 +28,7 @@
         <a href="#waterfront">The Waterfront</a>
         <a href="#explore">Explore Oslob</a>
         <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
         <a href="#visit">Contact</a>
       </nav>
       <a class="button button-aqua header-book" href="#inquire">Plan your stay</a>
@@ -113,12 +114,20 @@
               <a class="text-link" href="#resort-photos">View resort photos</a>
             </div>
           </div>
-          <figure class="stay-photo">
-            <a href="assets/resort-gardens.webp" data-photo="Seascape guest buildings">
-              <img src="assets/resort-gardens.webp" alt="Flowers and loungers beside the white Seascape guest buildings" width="417" height="235" loading="lazy">
-            </a>
-            <figcaption>Guest buildings at Seascape</figcaption>
-          </figure>
+          <div class="stay-gallery" aria-label="Views of a Seascape guest room">
+            <figure>
+              <a href="assets/room-interior.webp" data-photo="Inside a Seascape guest room">
+                <img src="assets/room-interior.webp" alt="A bed with white linens and a teal headboard in a Seascape guest room" width="576" height="1024" loading="lazy">
+              </a>
+              <figcaption>Inside a Seascape guest room</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/room-window.webp" data-photo="The view from the room">
+                <img src="assets/room-window.webp" alt="Palm trees and the resort pool visible from the guest room window" width="576" height="1024" loading="lazy">
+              </a>
+              <figcaption>The view from the same room</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -246,6 +255,38 @@
             <img src="assets/whale-film.webp" alt="" width="1120" height="630" loading="lazy">
             <span><span class="play-icon" aria-hidden="true"></span>A whale shark off Cebu</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-inner">
+        <div class="faq-intro">
+          <p class="eyebrow">Before you arrive</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <a class="text-link" href="https://wa.me/639064456259" target="_blank" rel="noopener">Ask us on WhatsApp</a>
+        </div>
+        <div class="faq-answers">
+          <details>
+            <summary>How do I check rates and availability?</summary>
+            <p>Enter your dates and guest count in the <a href="#inquire">stay inquiry form</a>. It opens a WhatsApp message with your details so the resort can confirm room options and rates.</p>
+          </details>
+          <details>
+            <summary>Do you have sea-view rooms?</summary>
+            <p>Sea-view rooms are available. Ask the resort which rooms are open for your dates and what bedding options suit your group.</p>
+          </details>
+          <details>
+            <summary>What’s available at the resort?</summary>
+            <p>Seascape has an oceanfront pool, shoreline access, on-site dining, and guest parking. Ask the resort about meal service during your stay.</p>
+          </details>
+          <details>
+            <summary>Where is Seascape Beach Resort?</summary>
+            <p>We’re on the Natalio B. Bacalso South National Highway in Barangay Pungtod, Oslob, Cebu. See <a href="#visit">the address and directions</a>.</p>
+          </details>
+          <details>
+            <summary>What can I do nearby?</summary>
+            <p>Explore <a href="#explore">Tumalog Falls, snorkeling, and whale shark watching in Tan-awan</a>. Check opening times and local conditions before heading out.</p>
+          </details>
         </div>
       </div>
     </section>

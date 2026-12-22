@@ -1,6 +1,6 @@
 const menu = document.querySelector('.menu-button');
 const navigation = document.querySelector('#primary-navigation');
-const mobile = matchMedia('(max-width: 1060px)');
+const mobile = matchMedia('(max-width: 1140px)');
 
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
