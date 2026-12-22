@@ -4,4 +4,4 @@ A static website concept for the beachfront resort in Pungtod, Oslob, Cebu. Serv
 
 The date and guest form prepares a WhatsApp inquiry. The resort confirms rooms and rates directly. Location and contact details come from the project brief. The site uses a noindex directive while the concept is under review.
 
-The Facebook page supplies the resort mark used in the favicon. The graded stock video and destination photography depict Cebu and its surroundings. The rooms section links to the resort’s own photo gallery. Media and fonts are hosted with the site.
+The resort’s Facebook page supplies the sail mark. The graded destination photography and short coastal film depict Cebu and its surroundings. The rooms section links to the resort’s own photo gallery. Media and fonts are hosted with the site.

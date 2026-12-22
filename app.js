@@ -1,6 +1,6 @@
 const menu = document.querySelector('.menu-button');
 const navigation = document.querySelector('#primary-navigation');
-const mobile = matchMedia('(max-width: 800px)');
+const mobile = matchMedia('(max-width: 940px)');
 
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
@@ -27,46 +27,23 @@ document.addEventListener('keydown', (event) => {
 mobile.addEventListener('change', syncMenu);
 syncMenu();
 
-const video = document.querySelector('#coast-video');
-const videoControl = document.querySelector('.video-control');
-const videoLabel = videoControl.querySelector('.video-label');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const watchFilm = document.querySelector('#watch-film');
+const film = document.querySelector('#coast-film');
+const video = film.querySelector('video');
 
-function syncPlayback() {
-  videoControl.classList.toggle('is-paused', video.paused);
-  videoLabel.textContent = video.paused ? 'Play video' : 'Pause video';
-}
-
-function playCoast() {
+watchFilm.addEventListener('click', (event) => {
+  if (typeof film.showModal !== 'function') return;
+  event.preventDefault();
   if (!video.getAttribute('src')) video.src = video.dataset.src;
-  video.play().catch(() => syncPlayback());
-}
-
-video.addEventListener('playing', () => {
-  video.classList.add('is-playing');
-  syncPlayback();
+  film.showModal();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.play().catch(() => {});
+  }
 });
-video.addEventListener('pause', syncPlayback);
-video.addEventListener('error', () => {
-  video.classList.remove('is-playing');
-  videoControl.hidden = true;
+film.addEventListener('close', () => {
+  video.pause();
+  watchFilm.focus();
 });
-videoControl.addEventListener('click', () => {
-  if (video.paused) playCoast();
-  else video.pause();
-});
-reducedMotion.addEventListener('change', () => {
-  if (reducedMotion.matches) video.pause();
-});
-
-videoControl.hidden = false;
-syncPlayback();
-if (!reducedMotion.matches && !navigator.connection?.saveData) {
-  if (document.readyState === 'complete') playCoast();
-  else window.addEventListener('load', () => {
-    if (!reducedMotion.matches && !video.getAttribute('src')) playCoast();
-  }, { once: true });
-}
 
 const form = document.querySelector('#inquiry-form');
 const arrival = form.elements.arrival;
